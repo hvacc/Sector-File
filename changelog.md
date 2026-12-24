@@ -1904,3 +1904,14 @@ The format is based on [Keep a Changelog github.com/hvacc/Sector-File/issues
 - [SECTORS] Ownership | Extend LCCCEL lateral AoR to cover same lateral AoR as LCCCE (#544)
 - [PLUGINS] TopSkyMaps | Replaced LCLK ground release point polygon labels with dynamic TopSky TEXT labels (#523)
 - [PLUGINS] TopSkySettings | Refined STCA settings & Restored Alt_Digits=2
+
+## Changes Release 2613
+
+### LGGG
+
+### Changed:
+- [SCT Entries/Regions] LGKF Groundlayout Updated (#520)
+- [PLUGINS] CDM | Updated to version 2.32 (#548)
+
+### Fixed:
+- [BUG] 2611 release known bugs [(discord announcement)](https://discord.com/channels/194545386658988033/689990922892476540/1572238765609455787)
